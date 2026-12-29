@@ -26,3 +26,10 @@ Add scripts to automate installation of:
 * oh-my-zsh
 * leiningen
 * clojure
+
+## Project map
+
+| Path | Purpose |
+|---|---|
+| `vscode/` | Project directory |
+| `profiles.clj` | Project file |
